@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'http://localhost:8000/api'
+    baseURL: 'https://digital-recipe-book-backend.onrender.com'
 });
 
 // THIS IS THE BRIDGE: It attaches your login token to every request
